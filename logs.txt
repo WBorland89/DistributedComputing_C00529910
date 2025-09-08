@@ -1,0 +1,36 @@
+    1  exit
+    2  sudo yum install tmux
+    3  ls -l
+    4  mkdir test_dir
+    5  cd test_dir
+    6  touch file1.txt
+    7  cp file1.txt file2.txt
+    8  mv file2.txt ../
+    9  rm file1.txt
+   10  date
+   11  cal
+   12  uptime
+   13  w
+   14  whoami
+   15  finger user
+   16  uname -a
+   17  which app
+   18  ps
+   19  top
+   20  -q
+   21  kill pid
+   22  killall proc
+   23  bg
+   24  ping host
+   25  whois domain
+   26  wget file
+   27  free
+   28  du
+   29  df
+   30  whereis clock
+   31  which clock
+   32  finger wesle
+   33  head file1.txt
+   34  df
+   35  dig domain
+   36  history | tail -n 50 > logs.txt
